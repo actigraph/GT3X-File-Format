@@ -78,7 +78,7 @@ An 'Activity2' (id: 0x1A) log record type with a 1-byte payload is captured on a
         <td>10</td>
         <td>Z</td>
         <td>0x42 0x01</td>
-        <td>332</td>
+        <td>322</td>
 		<td>1.258</td>
     </tr>
 	<tr>
